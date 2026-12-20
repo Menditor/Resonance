@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "resonance.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ClientTick", "SoundPlayback", "SourceId", "EngineClose"],
+  "injectors": {"defaultRequire": 1}
+}
